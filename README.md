@@ -259,13 +259,22 @@ theeussx@linux:~$
 
 ---
 
-## `06`  GITHUB ANALYTICS
+---
+
+## `06` GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=theeussx&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000" height="170" alt="GitHub Statistics"/>
+<!-- GitHub Overview -->
+<img src="https://github-readme-stats-fast.vercel.app/api?username=theeussx&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&icon_color=6366F1&title_color=6366F1&text_color=94A3B8" height="180" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=theeussx&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000" height="170" alt="Most Used Languages"/>
+<!-- Most Used Languages -->
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=theeussx&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=6366F1&text_color=94A3B8" height="180" alt="Most Used Languages"/>
+
+<br><br>
+
+<!-- Contribution Streak -->
+<img src="https://streak-stats.demolab.com/?user=theeussx&theme=dark&hide_border=true&background=00000000&ring=6366F1&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=6366F1&sideLabels=94A3B8&dates=64748B&locale=pt_BR" width="75%" alt="GitHub Contribution Streak"/>
 
 </div>
 
